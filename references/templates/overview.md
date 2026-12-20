@@ -1,23 +1,25 @@
-# Output for Overview mode
+## [Feature Name]
 
+### What It Does
 
-## [Subject Name]
+Answer the user's main question first. Give the purpose and visible outcome in a few sentences.
 
-### 1. Overview
-#### Purpose
-#### Problem It Solves
-#### Behavior
+### How It Works
 
-### 2. Architecture and Components
+Explain the main components together if that makes the flow easier to follow.
 
-### 3. How It Works
-#### Execution Flow
-#### Mermaid Diagram
+### Execution Flow
 
-### 4. Key Rules and Behaviors
+Walk from trigger to result in a few stages. Cite the code behind each stage as you go.
 
-### 5. Design Reasoning
+### Important Rules and Behaviors
 
-### 6. Related Files and Symbols
+Highlight any remaining rule that changes how the reader should interpret the result.
 
-### 7. Uncertainties
+### What Remains Unknown
+
+If a gap still needs explanation, name the evidence that would resolve it.
+
+### Where to Read the Code
+
+Give the shortest reading order from the entry point to the code that explains the outcome. Say what to look for at each stop.
