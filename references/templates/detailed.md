@@ -1,33 +1,25 @@
-# Output for Detailed mode
+## [Feature Name]
 
-## [Subject Name]
+### What It Does
 
-### 1. Overview
-#### Purpose
-#### Problem It Solves
-#### Behavior
+Answer the user's questions up front, including the outcome for the supplied inputs.
 
-### 2. Architecture and Components
-#### Architectural Boundaries
-#### Component Responsibilities
-#### Dependencies
+### How It Works
 
-### 3. Implementation Flow
-#### Entry Points
-#### Execution Flow
-#### Data Flow
-#### Mermaid Diagram
+Explain responsibilities within the flow unless a separate map helps. Give design reasoning only when useful, with its source or an explicit inference label.
 
-### 4. Business Rules and Constraints
+### Execution Flow
 
-### 5. Side Effects and State Changes
+Follow the scenario in execution order. Name the responsible symbols and show how control and data pass between them. Cite each important connection where it occurs, including both ends of indirect calls. Keep decisive transformations visible when grouping routine steps.
 
-### 6. Error Handling
+### Important Rules and Behaviors
 
-### 7. Design Reasoning
+Include only conditions or failures that change the scenario and were not already explained. State what changes for the caller or user.
 
-### 8. Related Files and Symbols
+### What Remains Unknown
 
-### 9. Uncertainties
+For unresolved paths that need further explanation, identify the last confirmed step and the evidence needed to continue.
 
-### 10. Understanding Coverage
+### Where to Read the Code
+
+Pick the most useful starting points from the cited locations. For each, name the symbol to inspect and the decision or connection to follow.
