@@ -1,33 +1,25 @@
-# Output for Detailed mode
+## [Feature Name]
 
-## [Subject Name]
+### What It Does
 
-### 1. Overview
-#### Purpose
-#### Problem It Solves
-#### Behavior
+Explain the purpose, inputs, and relevant outcomes before introducing implementation details.
 
-### 2. Architecture and Components
-#### Architectural Boundaries
-#### Component Responsibilities
-#### Dependencies
+### How It Works
 
-### 3. Implementation Flow
-#### Entry Points
-#### Execution Flow
-#### Data Flow
-#### Mermaid Diagram
+Explain component responsibilities and how they interact. Include relevant design reasoning with its source or an explicit inference label.
 
-### 4. Business Rules and Constraints
+### Execution Flow
 
-### 5. Side Effects and State Changes
+Trace each relevant entry point step by step. Cite the code connecting important calls, callbacks, and asynchronous handoffs. Follow meaningful values through transformations and branches to their outcomes.
 
-### 6. Error Handling
+### Important Rules and Behaviors
 
-### 7. Design Reasoning
+Explain which conditions change the result, what state or external effects follow, and how failures propagate or are handled. Avoid repeating the walkthrough.
 
-### 8. Related Files and Symbols
+### Where to Read the Code
 
-### 9. Uncertainties
+Order the source locations by the path a reader can follow. Include the path, symbol, line when available, and what to inspect at each stop.
 
-### 10. Understanding Coverage
+### What Remains Unknown
+
+Identify where each unresolved path stops, what remains uncertain, and what evidence would connect the missing steps.

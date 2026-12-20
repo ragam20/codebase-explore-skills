@@ -1,7 +1,7 @@
 interface:
   display_name: "Codebase Explorer"
-  short_description: "Explore and understand existing codebase."
-  default_prompt: "$codebase-explore Explore and explain the requested feature"
+  short_description: "Trace how a feature works and where to read the code"
+  default_prompt: "$codebase-explore Trace this feature from its trigger to its effects and show me where to follow it in the code."
 
 policy:
-  allow_implicit_invocation: false 
+  allow_implicit_invocation: false

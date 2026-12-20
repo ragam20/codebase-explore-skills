@@ -1,29 +1,11 @@
 # Analysis Modes
 
-The skills supports two analysis modes:
-
-- Overview
-- Detailed
-
-Analysis mode determines the depth of exploration and explanation within the selected analysis scope.
-
-
-| Content | Overview | Detailed |
+| | Overview | Detail |
 |---|---|---|
-| Purpose | Yes | Yes |
-| Behavior | High-level | Detailed |
-| Architecture | Simplified | Detailed |
-| Execution Flow | High-level | Step-by-step |
-| Understanding Coverage | Hidden | Visible |
+| Request | Orientation, purpose, or a high-level walkthrough | Step-by-step execution, data changes, or an in-depth explanation |
+| Flow | Main trigger, components, and outcome | Relevant calls, bindings, decision points, and asynchronous handoffs |
+| Behavior | Key rules, state changes, and major failure paths | Transformations, side effects, error handling, and outcomes by branch |
+| Navigation | Primary files and symbols in reading order | Source locations for each important transition |
+| Diagram | Main relationships | Relevant conditions and execution boundaries |
 
-
-## Mode selection
-
-- Respect the mode explicitly requested by the user.
-- Default is `Overview` when the mode unclear.
-
-## Mode transition
-
-- Allow mode changes during follow-up conversations
-- Reuse relevant findings when they remain current.
-- Avoid unnecessary repetition.
+Depth can change between turns. A narrow question may require detailed tracing even when the answer fits in a few lines. Keep the same evidence standard at both depths.

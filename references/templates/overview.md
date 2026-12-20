@@ -1,23 +1,25 @@
-# Output for Overview mode
+## [Feature Name]
 
+### What It Does
 
-## [Subject Name]
+Describe the purpose and the outcome the user would recognize.
 
-### 1. Overview
-#### Purpose
-#### Problem It Solves
-#### Behavior
+### How It Works
 
-### 2. Architecture and Components
+Introduce the main components and the role each plays.
 
-### 3. How It Works
-#### Execution Flow
-#### Mermaid Diagram
+### Execution Flow
 
-### 4. Key Rules and Behaviors
+Walk from the trigger to the result. Cite the main transitions as you go.
 
-### 5. Design Reasoning
+### Important Rules and Behaviors
 
-### 6. Related Files and Symbols
+Highlight the conditions, state changes, and failures that most affect the outcome.
 
-### 7. Uncertainties
+### Where to Read the Code
+
+Give a short reading order with the key files, symbols, and a reason to visit each.
+
+### What Remains Unknown
+
+Name any material gap and the source that could clarify it.
