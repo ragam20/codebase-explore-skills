@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codebase Explorer"
+  short_description: "Explore and understand existing codebase."
+  default_prompt: "$codebase-explore Explore and explain the requested feature"
+
+policy:
+  allow_implicit_invocation: false 
