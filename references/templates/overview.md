@@ -2,24 +2,24 @@
 
 ### What It Does
 
-Describe the purpose and the outcome the user would recognize.
+Answer the user's main question first. Give the purpose and visible outcome in a few sentences.
 
 ### How It Works
 
-Introduce the main components and the role each plays.
+Explain the main components together if that makes the flow easier to follow.
 
 ### Execution Flow
 
-Walk from the trigger to the result. Cite the main transitions as you go.
+Walk from trigger to result in a few stages. Cite the code behind each stage as you go.
 
 ### Important Rules and Behaviors
 
-Highlight the conditions, state changes, and failures that most affect the outcome.
-
-### Where to Read the Code
-
-Give a short reading order with the key files, symbols, and a reason to visit each.
+Highlight any remaining rule that changes how the reader should interpret the result.
 
 ### What Remains Unknown
 
-Name any material gap and the source that could clarify it.
+If a gap still needs explanation, name the evidence that would resolve it.
+
+### Where to Read the Code
+
+Give the shortest reading order from the entry point to the code that explains the outcome. Say what to look for at each stop.

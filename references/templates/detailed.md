@@ -2,24 +2,24 @@
 
 ### What It Does
 
-Explain the purpose, inputs, and relevant outcomes before introducing implementation details.
+Answer the user's questions up front, including the outcome for the supplied inputs.
 
 ### How It Works
 
-Explain component responsibilities and how they interact. Include relevant design reasoning with its source or an explicit inference label.
+Explain responsibilities within the flow unless a separate map helps. Give design reasoning only when useful, with its source or an explicit inference label.
 
 ### Execution Flow
 
-Trace each relevant entry point step by step. Cite the code connecting important calls, callbacks, and asynchronous handoffs. Follow meaningful values through transformations and branches to their outcomes.
+Follow the scenario in execution order. Name the responsible symbols and show how control and data pass between them. Cite each important connection where it occurs, including both ends of indirect calls. Keep decisive transformations visible when grouping routine steps.
 
 ### Important Rules and Behaviors
 
-Explain which conditions change the result, what state or external effects follow, and how failures propagate or are handled. Avoid repeating the walkthrough.
-
-### Where to Read the Code
-
-Order the source locations by the path a reader can follow. Include the path, symbol, line when available, and what to inspect at each stop.
+Include only conditions or failures that change the scenario and were not already explained. State what changes for the caller or user.
 
 ### What Remains Unknown
 
-Identify where each unresolved path stops, what remains uncertain, and what evidence would connect the missing steps.
+For unresolved paths that need further explanation, identify the last confirmed step and the evidence needed to continue.
+
+### Where to Read the Code
+
+Pick the most useful starting points from the cited locations. For each, name the symbol to inspect and the decision or connection to follow.

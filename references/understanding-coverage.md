@@ -3,10 +3,11 @@
 Check the following internally at the requested depth.
 
 - What triggers the behavior, and which components handle it?
-- What evidence connects the important transitions to their outcomes?
-- Which data changes, state updates, and side effects matter?
+- Does each cited location show who performs the action or how control reaches them?
+- Where does direct evidence end, and which conclusions depend on behavior outside it?
+- Does the answer for each input reflect the final transformations, state updates, and side effects?
 - Which rules, branches, and failures affect the result?
-- Can the reader retrace the explanation using the cited locations?
+- Can the reader follow the condensed explanation from the suggested starting points without guessing a missing connection?
 
 Assign each item a status.
 

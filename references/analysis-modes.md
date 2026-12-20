@@ -3,9 +3,9 @@
 | | Overview | Detail |
 |---|---|---|
 | Request | Orientation, purpose, or a high-level walkthrough | Step-by-step execution, data changes, or an in-depth explanation |
-| Flow | Main trigger, components, and outcome | Relevant calls, bindings, decision points, and asynchronous handoffs |
-| Behavior | Key rules, state changes, and major failure paths | Transformations, side effects, error handling, and outcomes by branch |
-| Navigation | Primary files and symbols in reading order | Source locations for each important transition |
+| Flow | Group related steps from trigger to outcome | Show how control passes between the responsible symbols, including indirect and asynchronous calls |
+| Behavior | Explain the rules and state changes that shape the result | Follow decisive values through transformations, side effects, and failures that change the result |
+| Evidence | Cite the code behind each main stage | Cite the calls, bindings, and conditions connecting important steps |
 | Diagram | Main relationships | Relevant conditions and execution boundaries |
 
-Depth can change between turns. A narrow question may require detailed tracing even when the answer fits in a few lines. Keep the same evidence standard at both depths.
+Depth can change between turns. Verify the connections behind a summary as carefully as those in a detailed trace. A narrow question may require deep tracing even when the answer fits in a few lines.
